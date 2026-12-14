@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="asphalt" x1=".18" y1="0" x2=".84" y2="1">
+      <stop stop-color="#26313d"/><stop offset="1" stop-color="#070b11"/>
+    </linearGradient>
+    <linearGradient id="paint" x1="0" y1="1" x2=".72" y2=".08">
+      <stop stop-color="#ff3e12"/><stop offset="1" stop-color="#ff893d"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="55" fill="url(#asphalt)" stroke="#485361" stroke-width="5"/>
+  <path d="M28 197 86 59h38L66 197z M82 197l58-138h38l-58 138z" fill="url(#paint)"/>
+  <path d="M136 197 194 59h37l-57 138z" fill="#f8f7f3"/>
+</svg>
